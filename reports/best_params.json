@@ -1,0 +1,14 @@
+{
+  "Popularity": {},
+  "ItemKNN": {
+    "k": 10,
+    "shrink": 10
+  },
+  "UserKNN": {
+    "k": 200,
+    "shrink": 0
+  },
+  "SVD": {
+    "n_factors": 256
+  }
+}

@@ -1,0 +1,9 @@
+# Runtime dependencies for the Streamlit app (used by Streamlit Community Cloud).
+# For development: pip install -e ".[app,dev]"
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+streamlit>=1.50
+altair>=5
+-e .
